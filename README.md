@@ -101,9 +101,6 @@ Frontend: Mobile-friendly web / PWA interface
 Platform: Android / iOS / Web (planned)
 ⚡ Installation
 bash
-# Clone the repository
-git clone https://github.com/your-org/vernacular-fraudshield-ai.git
-cd vernacular-fraudshield-ai
 # Install dependencies
 pip install -r requirements.txt    # Python backend (agent services)
 # or
