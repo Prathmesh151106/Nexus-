@@ -37,3 +37,4 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 Vernacular FraudShield AI is an assistive tool and **does not replace official cybercrime authorities or law enforcement**. Always verify critical financial decisions with your bank and report suspected fraud to **1930** or your nearest cybercrime cell. The maintainers are not liable for any financial loss or decisions made based on this tool's output.
 ---
 **Built with ❤️ to protect everyday Indian citizens from digital fraud.**
+**Built with ❤️ to protect everyday Indian citizens from digital fraud.**
